@@ -23,7 +23,6 @@ float area(float a, float b)
 int main()
 {
     float a, b, r;
-    float result;
 
     cout << "Enter length(a), width(b), radius(r): ";
     cin >> a >> b >> r;
@@ -31,5 +30,6 @@ int main()
     cout << "Area of Trangel = " << area(0.5, a, b) << endl;
     cout << "Area of Circle = " << area(r) << endl;
     cout << "Area of Rectangle = " << area(a, b) << endl;
+    return 0;
 }
 // this code calculates the area of different shapes (triangle, circle, and rectangle) using function overloading. It defines three overloaded functions named `area`, each taking different parameters to calculate the area of a triangle, circle, and rectangle respectively. The user is prompted to enter the length, width, and radius, and the program outputs the calculated areas for each shape.
